@@ -15,7 +15,7 @@
     },
     "require-dev": {
         "symfony/console": "~2.4",
-        "phpunit/phpunit": "~4.4"
+        "phpunit/phpunit": "~4.4 || ~12.0"
     },
     "autoload": {
         "psr-4": {
